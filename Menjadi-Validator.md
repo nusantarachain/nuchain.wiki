@@ -1,4 +1,3 @@
-# Menjadi Validator Nuchain
 
 Dokumen ini berisi prosedur dan cara menjadi validator Nuchain.
 
