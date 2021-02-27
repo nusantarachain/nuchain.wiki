@@ -3,9 +3,9 @@ Dokumen ini berisi prosedur dan cara menjadi validator Nuchain.
 
 ## Memasang Nuchain Node
 
-Pertama yang Anda butuhkan adalah memasang Nuchain Node di server/komputer Anda dengan cara mengkompilasi dari `master` *branch* di repository ini atau download *pre-built binary*-nya di halaman [releases](https://github.com/nusantarachain/nuchain/releases).
+Pertama yang Anda butuhkan adalah memasang Nuchain Node di server/komputer Anda dengan cara mengkompilasi kode sumber dari `master` *branch* di repository ini atau download *pre-built binary*-nya di halaman [releases](https://github.com/nusantarachain/nuchain/releases).
 
-Apabila ingin memasang dari kode sumber bisa mengikuti langkah-langkah [pasang dari kode sumber](https://github.com/nusantarachain/nuchain/blob/master/README.md#dari-kode-sumber) di README.md.
+Jika ingin memasang dari kode sumber bisa ikuti langkah-langkah [pasang dari kode sumber](https://github.com/nusantarachain/nuchain/blob/master/README.md#dari-kode-sumber) di README.md.
 
 ## Hubungkan
 
