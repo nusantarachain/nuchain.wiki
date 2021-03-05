@@ -21,7 +21,7 @@ $ ./nuchain --validator
 
 **CATATAN:** Jalankan Nuchain sebagai service agar apabila komputer mati/restart bisa jalan lagi secara otomatis.
 
-Cara lain tercepat untuk dapat menjalankan Nuchain node adalah dengan menggunakan [Docker](https://docker.com/), baca caranya [di sini](/nusantarachain/nuchain/wiki/Nuchain-Docker-Setup).
+Cara lain tercepat untuk dapat menjalankan Nuchain node adalah dengan menggunakan [Docker](https://docker.com/), baca caranya [di sini](/nusantarachain/nuchain/wiki/Docker-Setup).
 
 ## Hubungkan
 
