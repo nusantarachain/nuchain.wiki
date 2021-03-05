@@ -7,6 +7,20 @@ Pertama yang Anda butuhkan adalah memasang Nuchain Node di server/komputer Anda 
 
 Jika ingin memasang dari kode sumber bisa ikuti langkah-langkah [pasang dari kode sumber](https://github.com/nusantarachain/nuchain/blob/master/README.md#dari-kode-sumber) di README.md.
 
+Setelah Anda download dari halaman [releases](https://github.com/nusantarachain/nuchain/releases) extract/unzip file zip-nya:
+
+```bash
+$ unzip nuchain-0.1.3-3cb5203af-linux.zip
+```
+
+Jalankan:
+
+```bash
+$ ./nuchain --validator
+```
+
+**CATATAN:** Jalankan Nuchain sebagai service agar apabila komputer mati/restart bisa jalan lagi secara otomatis.
+
 ## Hubungkan
 
 Anda perlu menghubungkan akun Anda dengan mesin validator sehingga sistem Nuchain tahu mesin validatornya milik siapa.
