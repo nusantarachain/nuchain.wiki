@@ -17,3 +17,10 @@ Pada jendela nominator tampak beberapa input yang perlu diisi:
 * **value bonded** - adalah jumlah ARA yang akan di-*stake*, jangan memasukkan semua yang ARA yang Anda miliki, terutama apabila *stash* dan *controller account* sama maka Anda tidak bisa melakukan *payout* untuk menarik *rewards* dikemudian hari, karena untuk menarik *rewards* perlu ARA sebagai *fee*-nya.
 * **on-chain bonding duration** - adalah masa tunggu *stake* akan dikunci dan tidak bisa digunakan, apabila Anda ingin melakukan *unstake* maka akan terealisasikan setelah berakhir masa tunggu tersebut.
 * **payment destination** - adalah akun yang akan dijadikan sebagai penerima **rewards** nantinya.
+
+![payment destination](https://i.imgur.com/YSW02Zs.png)
+
+* **Stash account (increase the amount at stake)** - apabila Anda memilih ini maka setiap **rewards** yang didapatkan akan ditransfer ke akun *stash* dan akan meningkatkan jumlah *stake*-nya secara otomatis (terkunci).
+* **Stash account (do not increase the amount at stake)** - *rewards* akan ditransfer ke akun *stash* namun tidak meningkatkan jumlah *stake*-nya, artinya tidak dikunci dan bisa digunakan.
+* **Controller account** - *rewards* akan ditransfer ke kaun *controller* dan tidak meningkatkan nilai *stake*-nya.
+* **Specified payment account** - *rewards* akan ditransfer ke akun tertentu yang dipilih oleh Anda selain *stash* dan *controller*.
