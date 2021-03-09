@@ -7,3 +7,13 @@ Nominator adalah individu yang ingin berpartisipasi dalam mengamankan jaringan n
 ## Cara menjadi Nominator
 
 Buka [Nuchain Dashboard](https://dashboard.nuchain.network) lalu pilih menu `Network` > `Staking` > `Account actions` lalu klik tombol `Nominator`
+
+Pada jendela nominator tampak beberapa input yang perlu diisi:
+
+![Nominator](https://i.imgur.com/z3ZlnIg.png)
+
+* **stash account** - adalah akun yang akan dijadikan sebagai *holding* dari proses nominasi, akun ini bukan digunakan untuk transaksi harian tetapi hanya untuk menghandle proses nominasi, dimana Anda bisa menggunakan akun ini untuk meningkatkan jumlah *stake* dari setiap *rewards* yang didapatkan.
+* **controller account** - adalah akun yang mengontrol *Stash Account*. Ini boleh sama dengan yang akan digunakan sebagai *stash account*, namun direkomendasikan dibedakan.
+* **value bonded** - adalah jumlah ARA yang akan di-*stake*, jangan memasukkan semua yang ARA yang Anda miliki, terutama apabila *stash* dan *controller account* sama maka Anda tidak bisa melakukan *payout* untuk menarik *rewards* dikemudian hari, karena untuk menarik *rewards* perlu ARA sebagai *fee*-nya.
+* **on-chain bonding duration** - adalah masa tunggu *stake* akan dikunci dan tidak bisa digunakan, apabila Anda ingin melakukan *unstake* maka akan terealisasikan setelah berakhir masa tunggu tersebut.
+* **payment destination** - adalah akun yang akan dijadikan sebagai penerima **rewards** nantinya.
