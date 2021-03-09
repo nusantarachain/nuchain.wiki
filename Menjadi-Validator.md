@@ -1,5 +1,5 @@
 
-Dokumen ini berisi prosedur dan cara menjadi validator Nuchain.
+Dokumen ini berisi prosedur dan cara menjadi validator Nuchain. Untuk menjadi validator pastikan Anda telah memiliki akun Nuchain terlebih dahulu, cara membuat akun bisa baca [di sini](https://github.com/nusantarachain/nuchain/wiki/Membuat-Akun).
 
 ## Memasang Nuchain Node
 
