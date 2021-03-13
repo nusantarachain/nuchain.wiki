@@ -3,11 +3,11 @@ Dokumen ini berisi prosedur dan cara menjadi validator Nuchain. Untuk menjadi va
 
 ## Memasang Nuchain Node
 
-Pertama yang Anda butuhkan adalah memasang Nuchain Node di server/komputer Anda dengan cara mengkompilasi kode sumber dari `master` *branch* di repository ini atau download *pre-built binary*-nya di halaman [releases](https://github.com/nusantarachain/nuchain/releases).
+Pertama yang Anda butuhkan adalah memasang Nuchain node di server/komputer Anda dengan cara mengkompilasi kode sumber dari `master` *branch* di repository ini atau download *pre-built binary*-nya di halaman [releases](https://github.com/nusantarachain/nuchain/releases).
 
 Jika ingin memasang dari kode sumber bisa ikuti langkah-langkah [pasang dari kode sumber](https://github.com/nusantarachain/nuchain/blob/master/README.md#dari-kode-sumber) di README.md.
 
-Setelah Anda download dari halaman [releases](https://github.com/nusantarachain/nuchain/releases) extract/unzip file zip-nya, contoh:
+Setelah Anda *download* dari halaman [releases](https://github.com/nusantarachain/nuchain/releases) extract/unzip file zip-nya, contoh:
 
 ```bash
 $ unzip nuchain-0.1.3-3cb5203af-linux.zip
@@ -25,8 +25,8 @@ Cara lain tercepat untuk dapat menjalankan Nuchain node adalah dengan menggunaka
 
 ## Hubungkan
 
-Anda perlu menghubungkan akun Anda dengan mesin validator sehingga sistem Nuchain tahu mesin validatornya milik siapa.
-Berikut adalah cara menghubungkan akun Nuchain dengan mesin validator kita:
+Anda perlu menghubungkan akun Anda dengan mesin validator sehingga sistem Nuchain mengetahui kemana *rewards* akan diberikan dari hasil kerja mesin validator tersebut.
+Berikut adalah cara menghubungkan akun Nuchain dengan mesin validator:
 
 1. Dapatkan session key dari mesin validator kita yang sudah jalan:
 
@@ -40,6 +40,8 @@ Output kurang lebih seperti berikut:
 {"jsonrpc":"2.0","result":"0x2320085170b06281aedc2df4296d7b5042abcef201c57f2e55201f7aefc6af0c5ac19e74b674cb97913d54d63255dc18fbe88ad73392576130e00803c7082716147a5768a1c7f8708379649c0c9246b049699109c94b7d8957ebb813af62620464a70e69288323168afd69358746d684fc178eefac06aa9e94028a0f409a6d1a","id":1}
 ```
 
+Kopi teks heksa yang panjang pada *field* *result* yang diawalai dengan `0x...`, teks tersebut adalah session key yang nantinya perlu dimasukkan pada tahap pendaftaran/pengajuan menjadi validator.
+
 ## Mengajukan Sebagai Validator
 
 Untuk mengajukan diri sebagai validator masuk ke [Nuchain Dashboard](https://nuchain.riset.tech) lalu menuju ke menu **Network** > **Staking** > **Account actions** kemudian klik tombol "**+ Validator**":
@@ -48,8 +50,10 @@ Untuk mengajukan diri sebagai validator masuk ke [Nuchain Dashboard](https://nuc
 
 Isi data yang diperlukan untuk proses *Staking* kemudian klik tombol **next**.
 
-Kopi text hexa yang panjang tersebut dan set sebagai session key di akun Anda yang akan dijadikan sebagai validator melalui [Nuchain Dashboard](https://nuchain.riset.tech):
+*Paste* teks heksa yang panjang tadi --yang didapatkan dari langkah sebelumnya-- ke dalam input *Keys from rotateKeys*:
 
 ![Set Session Key](https://i.imgur.com/pqUCE6X.png)
+
+*rewards commission percentage* bisa diisi 100% untuk mendapatkan seluruh *rewards* untuk diri sendiri (tidak termasuk *nominator*).
 
 Apabila ada kesulitan bisa tanya-tanya di grup [Element](https://app.element.io/#/room/!aYWUxhUvutqbMBQIsN:matrix.org) atau [Telegram](https://t.me/nusantarachain)
