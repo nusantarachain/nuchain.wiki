@@ -5,9 +5,11 @@ Baca: [cara menjadi validator](https://github.com/nusantarachain/nuchain/wiki/Me
 
 ## Saya telah menjadi validator tapi setelah sekian hari tidak mendapatkan *rewards*?
 
-Ada beberapa hal:
-1. Pastikan validator Anda telah masuk ke daftar validator aktif, bisa lihat [di dashboard bagian staking](https://dashboard.nuchain.network/#/staking). Apabila belum kemungkinan validator Anda berada di bagian *waiting* yang artinya belum terpilih oleh sistem.
-2. Validator mendapatkan *rewards* di setiap akhir era, dimana user perlu melakukan *payout* untuk mencairkan ARA-nya. Cara *payout* bisa baca [di sini](https://github.com/nusantarachain/nuchain/wiki/Payout).
+Ada beberapa kemungkinan:
+1. **Belum terpilih** - pastikan validator Anda telah masuk ke daftar validator aktif, bisa lihat [di dashboard bagian staking](https://dashboard.nuchain.network/#/staking). Apabila belum kemungkinan validator Anda berada di bagian *waiting* yang artinya belum terpilih oleh sistem.
+2. **Belum di-payout** - validator mendapatkan *rewards* di setiap akhir era, dimana user perlu melakukan *payout* untuk mencairkan ARA-nya. Cara *payout* bisa baca [di sini](https://github.com/nusantarachain/nuchain/wiki/Payout).
+3. **Mesin mati** - mesin yang digunakan untuk validator mati atau tidak aktif sehingga tidak membuat blok sama sekali.
+4. **Belum dihubungkan** - mesin validator belum dihubungkan menggunakan *session key*, baca [cara menjadi validator](https://github.com/nusantarachain/nuchain/wiki/Menjadi-Validator) untuk melihat cara menghubungkannya.
 
 ## Apakah Nuchain mendukung Smart Contract?
 
