@@ -11,7 +11,7 @@ Ada beberapa hal:
 1. Pastikan validator Anda telah masuk ke daftar validator aktif, bisa lihat [di dashboard bagian staking](https://dashboard.nuchain.network/#/staking). Apabila belum kemungkinan validator Anda berada di bagian *waiting* yang artinya belum terpilih oleh sistem.
 2. Validator mendapatkan *rewards* di setiap akhir era, dimana user perlu melakukan *payout* untuk mencairkan ARA-nya. Cara *payout* bisa baca [di sini](https://github.com/nusantarachain/nuchain/wiki/Payout).
 
-Q: Apakah Nuchain mendukung Smart Contract?
+Q: **Apakah Nuchain mendukung Smart Contract?**
 
 A: Ya, Nuchain mendukung Smart Contract, contoh aplikasi Smart Contract-nya bisa lihat [di sini](https://github.com/nusantarachain/onchain-apps).
 
