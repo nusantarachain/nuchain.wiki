@@ -42,7 +42,7 @@ this.contract.tx
     .addPoint(
         { value: 0, gasLimit: -1 },  // parameter wajib untuk setiap call
         this.memberHash,
-        10
+        10                           // jumlah point yang akan ditambahkan
     )
     .signAndSend(this.selectedAccount.address, this.signer, (status) => {
         this.errorInfo = "";
