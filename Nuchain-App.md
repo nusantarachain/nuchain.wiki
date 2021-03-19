@@ -40,13 +40,14 @@ Snippet kode dalam mengakses fungsi `addPoint` pada contoh applikasi [umkm4](htt
 ```javascript
 this.contract.tx
     .addPoint(
-        { value: 0, gasLimit: -1 },
+        { value: 0, gasLimit: -1 },  // parameter wajib untuk setiap call
         this.memberHash,
         10
     )
     .signAndSend(this.selectedAccount.address, this.signer, (status) => {
         this.errorInfo = "";
         if (status.isInBlock) {
+           // data telah tertulis di blok
            alert("Sukses, point telah ditambahkan!");
         }
     })
