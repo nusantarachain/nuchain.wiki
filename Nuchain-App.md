@@ -24,7 +24,7 @@ Klik **Next** dan masuk ke langkah selanjutnya konfigurasi:
 
 pada langkah ini Anda perlu mengisi: 
 
-* **deployment constructor** - sebagai entry point untuk menginstansiasi app-nya, apabila hanya ada satu *constructor* maka pilihan ini tidak bisa diganti.
+* **deployment constructor** - sebagai entry point untuk menginstansiasi app-nya, apabila hanya ada satu *constructor* maka pilihan ini tidak bisa diganti. Pada contoh gambar di atas saya membuat app yang pada bagian *constructor*-nya ada parameter **owner** yang saya siapkan untuk menset siapa yang akan menjadi pemilik dari kontrak ini, karena **owner** ini memiliki otorisasi khusus yakni menambahkan anggota, menambahkan poin dan mengurangi poin.
 * **endowment** - adalah biaya sewanya, perlu diketahui bahwa Nuchain menggunakan konsep sewa untuk setiap app yang jalan di atas jaringan Nuchain, hal ini untuk menghindari *spammer* dari melakukan serangan ddos dengan cara membanjiri jaringan menggunakan data kontrak sampah, dan sewa ini nilainya tergantung dari seberapa besar app yang akan di-*deploy* dan seberapa banyak *item storage* yang digunakan di dalamnya. Untuk contoh app [umkm4](https://github.com/nusantarachain/onchain-apps/blob/master/umkm4) hanya dibutuhkan 200 ARA untuk *endowment* ini, isi sesuai dengan app Anda.
 
 Langkah selanjutnya adalah **sign & deploy**.
