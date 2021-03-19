@@ -5,4 +5,4 @@ Dokumen ini berisi cara membuat dan mendeploy App ke jaringan Nuchain.
 ## Getting Started
 
 
-*tbd*
+*to be continued*
