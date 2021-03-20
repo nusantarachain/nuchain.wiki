@@ -3,6 +3,26 @@
 
 Baca: [cara menjadi validator](https://github.com/nusantarachain/nuchain/wiki/Menjadi-Validator)
 
+## Kenapa validator saya berada di waiting list terus?
+
+Ini berkaitan dengan maksimal validator pada Nuchain yang bisa dilihat di bagian **Staking** > **Staking overview**
+
+![maksimal validator](https://i.imgur.com/8snPCSR.png)
+
+Apabila jumlah validator telah mencapai batas maksimal maka sistem akan melakukan mekanisme pemilihan untuk menentukan siapa yang layak untuk masuk ke jajaran validator yang mana kelayakannya ditentukan oleh beberapa hal:
+1. Ketersediaan mesin validator yang selalu aktif/online. Jadi kalau mesin posisi mati atau sering mati maka akan jarang terpilih.
+2. Jumlah *stake* yang dijaminkan, semakin tinggi jumlah *stake* yang dijaminkan semakin tinggi kemungkinan terpilih sebagai validator.
+
+## Berapa stake minimal untuk bisa selalu terpilih sebagai validator?
+
+Tidak ada jumlah stake minimal, tetapi apabila batas maksimal jumlah validator telah tercapai validator yang tidak masuk butuh *stake* lebih besar dari *stake* validator terkecil saat ini untuk bisa menggantikannya, untuk melihat berapa nilai *stake* terkecil pada validator saat ini bisa lihat bagian **Staking** > **Targets**:
+
+![Minimal rata-rata stake nuchain](https://i.imgur.com/OTA9AfB.png)
+
+## Kapan validator dipilih?
+
+Validator dipilih oleh sistem setiap akhir sesi (4 jam sekali).
+
 ## Saya telah menjadi validator tapi setelah sekian hari tidak mendapatkan *rewards*?
 
 Ada beberapa kemungkinan:
