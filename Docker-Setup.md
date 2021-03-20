@@ -41,11 +41,15 @@ LimitNOFILE=10000
 ExecStartPre=-/usr/bin/docker stop nuchain
 ExecStartPre=-/usr/bin/docker rm nuchain
 ExecStart=/usr/bin/docker run --rm -v '/var/data:/data' -p '9933:9933' -p '9944:9944' -p '30333:30333' --name nuchain anvie/nuchain:latest-alpine nuchain --validator --base-path=/data --ws-external --rpc-external --rpc-methods=Unsafe
+
+[Install]
+WantedBy=multi-user.target
 ```
 
 Simpan konfigurasi di atas ke file `/etc/systemd/system/nuchain.service` lalu ketikkan:
 
 ```bash
 $ systemctl systemctl daemon-reload
+$ systemctl enable nuchain
 $ systemctl start nuchain
 ```
