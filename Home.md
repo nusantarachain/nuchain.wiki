@@ -7,3 +7,4 @@ Selamat datang di Nuchain Wiki!
 * [Menjadi Nominator](https://github.com/nusantarachain/nuchain/wiki/Menjadi-Nominator) - tutorial langkah-langkah menjadi nominator.
 * [Mencoba Nuchain menggunakan Docker](https://github.com/nusantarachain/nuchain/wiki/Docker-setup) - tutorial menjalankan Nuchain Node secara cepat dan mudah menggunakan Docker.
 * [Mendapatkan ARA](https://github.com/nusantarachain/nuchain/wiki/Faucet) - cara mendapatkan ARA untuk pertama kali.
+* [FAQ](https://github.com/nusantarachain/nuchain/wiki/Faucet) - Daftar pertanyaan yang sering ditanyakan.
