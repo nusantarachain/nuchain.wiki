@@ -43,6 +43,9 @@ Ya, ada dari komunitas: [https://faucet.nuchain.id](https://faucet.nuchain.id/).
 
 Era adalah putaran waktu yang di dalamnya terdiri dari beberapa sesi, pada Nuchain 1 era setara dengan 24 jam. Era ini memudahkan sistem dalam menghitung *rewards* dan melakukan perubahan yang terjadwal.
 
+## Ketika saya menjadi validator aktif dan komputer validator saya mati, apakah ada efeknya?
+
+Ya ada, apabila komputer yang dijadikan validator mati atau membuat *malicious block* ada kemungkinan sistem akan menghukum dengan cara memotong **slashing** **stake** yang Anda jaminkan (**bond**). Adapun besaran nilai yang dipotong dinamis tergantung seberapa membahayakan sebuah aktifitas tersebut pada jaringa.
 
 
 
