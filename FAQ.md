@@ -45,7 +45,7 @@ Era adalah putaran waktu yang di dalamnya terdiri dari beberapa sesi, pada Nucha
 
 ## Ketika saya menjadi validator aktif dan komputer validator saya mati, apakah ada efeknya?
 
-Ya ada, apabila komputer yang dijadikan validator mati atau membuat *malicious block* ada kemungkinan sistem akan menghukum dengan cara memotong (slashing) **stake** yang Anda jaminkan (**bond**). Adapun besaran nilai yang dipotong dinamis tergantung seberapa membahayakan sebuah aktifitas tersebut pada jaringa.
+Ya ada, apabila komputer yang dijadikan validator mati atau membuat *malicious block* ada kemungkinan sistem akan menghukum dengan cara memotong (slashing) **stake** yang Anda jaminkan (**bond**). Adapun besaran nilai yang dipotong dinamis tergantung seberapa membahayakan sebuah aktifitas tersebut pada jaringan.
 
 
 
