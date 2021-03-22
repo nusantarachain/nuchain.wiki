@@ -8,3 +8,4 @@ Selamat datang di Nuchain Wiki!
 * [Mencoba Nuchain menggunakan Docker](https://github.com/nusantarachain/nuchain/wiki/Docker-setup) - tutorial menjalankan Nuchain Node secara cepat dan mudah menggunakan Docker.
 * [Mendapatkan ARA](https://github.com/nusantarachain/nuchain/wiki/Faucet) - cara mendapatkan ARA untuk pertama kali.
 * [FAQ](https://github.com/nusantarachain/nuchain/wiki/FAQ) - Daftar pertanyaan yang sering ditanyakan.
+* [Bounty](https://github.com/nusantarachain/nuchain/wiki/Bounty) - Program bounty Nuchain.
