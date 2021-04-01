@@ -47,5 +47,11 @@ Era adalah putaran waktu yang di dalamnya terdiri dari beberapa sesi, pada Nucha
 
 Ya ada, apabila komputer yang dijadikan validator mati atau membuat *malicious block* ada kemungkinan sistem akan menghukum dengan cara memotong (slashing) **stake** yang Anda jaminkan (**bond**). Adapun besaran nilai yang dipotong dinamis tergantung seberapa membahayakan sebuah aktifitas tersebut pada jaringan.
 
+## Apa yang dimaksud `sync` ketika menjalankan node pertama kali
+
+Ketika menjadi validator baru untuk pertama kali maka *node* akan melakukan proses singkronisasi untuk mendapatkan seluruh data block di jaringan, proses ini akan memakan waktu yang lumayan lama ketika blok sudah sangat banyak, untuk mempercepat proses singkronisasi Anda bisa download *presync* data berikut: 
+* [Nuchain Data 1 April 2021 full RocksDB](http://dmcd6hvaqrxz0.cloudfront.net/nuchain/presync-data/nuchain-snapshot-20210401-full-rocks.7z)
+
+Extract menggunakan [7zip](https://www.7-zip.org/) dan arahkan *Nuchain node* ke data tersebut menggunakan parameter `--base-path`.
 
 
