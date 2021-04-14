@@ -61,6 +61,6 @@ Apabila ada kesulitan bisa tanya-tanya di grup [Element](https://app.element.io/
 ## Tips
 
 Ketika menjadi validator baru untuk pertama kali maka *node* akan melakukan proses singkronisasi, proses ini akan memakan waktu yang lumayan lama ketika blok sudah sangat banyak, untuk mempercepat proses singkronisasi Anda bisa download *presync* data berikut: 
-* [Nuchain Data 1 April 2021 full RocksDB](http://dmcd6hvaqrxz0.cloudfront.net/nuchain/presync-data/nuchain-snapshot-20210401-full-rocks.7z)
+* [Nuchain Data 14 April 2021 full RocksDB](http://dmcd6hvaqrxz0.cloudfront.net/nuchain/presync-data/nuchain-snapshot-20210421-full-rocks.7z)
 
 Extract menggunakan [7zip](https://www.7-zip.org/) dan arahkan *Nuchain node* ke data tersebut menggunakan parameter `--base-path`.
